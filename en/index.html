@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saudi Stocks Basic EPS | Weighted Share Calculator</title>
+<meta name="description" content="Calculate basic Saudi stock earnings per share from profit or loss and two periods of ordinary shares outstanding. Learn to read an IAS 33 filing note.">
+<link rel="stylesheet" href="../assets/eps.css">
+<script type="module" src="../assets/eps.js"></script>
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://alashum-alsueudia.onrender.com/en/">
+<link rel="alternate" hreflang="ar" href="https://alashum-alsueudia.onrender.com/">
+<link rel="alternate" hreflang="en" href="https://alashum-alsueudia.onrender.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://alashum-alsueudia.onrender.com/">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top"><a class="brand" href="./">EPS Notebook</a><a class="language" href="../" lang="ar" hreflang="ar">العربية</a></header>
+<main class="wrap" id="main">
+  <section class="intro"><div><h1>How does a change in share count affect EPS?</h1><p>Divide one reporting period into two segments by shares outstanding. The calculator weights the share counts by days and uses your earnings figure to illustrate basic EPS.</p></div><strong class="type" aria-hidden="true">EPS</strong></section>
+  <div class="desk">
+    <section class="worksheet" aria-labelledby="scenario-title">
+      <h2 id="scenario-title">Work through one reporting period</h2>
+      <form id="basic-eps" hidden>
+        <label class="earnings">Profit or loss attributable to ordinary shareholders in SAR<input type="number" inputmode="decimal" name="earnings" required min="-100000000000000" max="100000000000000" step="any"></label>
+        <div class="periods">
+          <fieldset><legend>First part of the period</legend><label>Ordinary shares outstanding<input type="number" inputmode="numeric" name="sharesA" min="1" max="100000000000000" step="1" required></label><label>Number of days<input type="number" inputmode="numeric" name="daysA" min="1" max="1000" step="1" required></label></fieldset>
+          <fieldset><legend>Second part of the period</legend><label>Ordinary shares outstanding<input type="number" inputmode="numeric" name="sharesB" min="1" max="100000000000000" step="1" required></label><label>Number of days<input type="number" inputmode="numeric" name="daysB" min="1" max="1000" step="1" required></label></fieldset>
+        </div>
+        <p class="fine">Enter full amounts, such as 9000000 for SAR nine million. Count how many days each number of shares was outstanding.</p>
+        <div class="actions"><button type="submit">Calculate basic EPS</button><button class="example" type="button" id="example">Load the worked example</button></div>
+      </form>
+      <noscript><p>Follow the worked example below to calculate basic EPS by hand.</p></noscript>
+    </section>
+    <section class="reading" aria-labelledby="results-title">
+      <h2 id="results-title">Calculation</h2>
+      <dl aria-live="polite" aria-atomic="true">
+        <div><dt>Basic EPS in SAR</dt><dd><output id="eps" form="basic-eps">—</output></dd></div>
+        <div><dt>Weighted average shares</dt><dd><output id="weighted" form="basic-eps">—</output></dd></div>
+      </dl>
+      <section class="time" aria-labelledby="weights-title">
+        <h3 id="weights-title">Share of days in each part</h3>
+        <div class="bar" aria-hidden="true"><span id="piece-a"></span><span id="piece-b"></span></div>
+        <div class="key"><p>First part <output id="weight-a" form="basic-eps">—</output></p><p>Second part <output id="weight-b" form="basic-eps">—</output></p></div>
+      </section>
+    </section>
+  </div>
+  <section class="explain"><h2>Read the note before comparing EPS</h2><article><h3>Identify the earnings figure</h3><p>For consolidated basic EPS, start from profit or loss attributable to ordinary equity holders of the parent. Match the opening and closing dates of the note, and check whether the company reports amounts in riyals, thousands or millions.</p></article><article><h3>Weight the share counts by time</h3><p>Suppose 50 million shares are outstanding for 60 days, then 60 million for 30 days. The weighted average is about 53.33 million shares. With illustrative earnings of SAR 9 million, basic EPS is approximately SAR 0.16875. The longer first segment carries more weight.</p></article><article><h3>Read the company’s diluted EPS separately</h3><p>IAS 33 requires companies to consider dilutive potential ordinary shares. Instruments such as convertible bonds and options can affect the numerator, denominator or both. This worksheet illustrates the basic calculation. For stock splits or bonus issues, use the issuer’s disclosures to understand adjustments to comparisons.</p></article></section>
+  <section class="sources"><h2>References</h2><ul><li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share.html/">IFRS Foundation, IAS 33 Earnings per Share</a></li><li><a href="https://www.saudiexchange.sa/Resources/fsPdf/8047_0_2026-03-31_15-01-08_En.pdf">Example notes to financial statements on Saudi Exchange</a></li></ul></section>
+</main>
+<footer class="wrap top footer"><span>EPS Notebook</span><a href="#main">Back to top</a></footer>
+</body>
+</html>

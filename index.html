@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ربحية السهم في الأسهم السعودية | حاسبة المتوسط المرجح</title>
+<meta name="description" content="احسب ربحية السهم الأساسية من الربح أو الخسارة المنسوبة للأسهم العادية، ومتوسط عدد الأسهم المرجح بالوقت.">
+<link rel="stylesheet" href="./assets/eps.css">
+<script type="module" src="./assets/eps.js"></script>
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://alashum-alsueudia.onrender.com/">
+<link rel="alternate" hreflang="ar" href="https://alashum-alsueudia.onrender.com/">
+<link rel="alternate" hreflang="en" href="https://alashum-alsueudia.onrender.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://alashum-alsueudia.onrender.com/">
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="wrap top"><a class="brand" href="./">مفكرة ربحية السهم</a><a class="language" href="./en/" lang="en" hreflang="en">English</a></header>
+<main class="wrap" id="main">
+  <section class="intro"><div><h1>عندما يتغيّر عدد الأسهم، كيف تُحسب ربحية السهم؟</h1><p>قسّم فترة التقرير إلى جزأين بحسب عدد الأسهم القائمة. تحسب الأداة المتوسط حسب الأيام، ثم توضح ربحية السهم الأساسية من الربح أو الخسارة التي تدخلها.</p></div><strong class="type" aria-hidden="true">EPS</strong></section>
+  <div class="desk">
+    <section class="worksheet" aria-labelledby="scenario-title">
+      <h2 id="scenario-title">جرّب حساب فترة واحدة</h2>
+      <form id="basic-eps" hidden>
+        <label class="earnings">الربح أو الخسارة العائدة للأسهم العادية بالريال<input type="number" inputmode="decimal" name="earnings" required min="-100000000000000" max="100000000000000" step="any"></label>
+        <div class="periods">
+          <fieldset><legend>الجزء الأول من الفترة</legend><label>الأسهم العادية القائمة<input type="number" inputmode="numeric" name="sharesA" min="1" max="100000000000000" step="1" required></label><label>عدد الأيام<input type="number" inputmode="numeric" name="daysA" min="1" max="1000" step="1" required></label></fieldset>
+          <fieldset><legend>الجزء الثاني من الفترة</legend><label>الأسهم العادية القائمة<input type="number" inputmode="numeric" name="sharesB" min="1" max="100000000000000" step="1" required></label><label>عدد الأيام<input type="number" inputmode="numeric" name="daysB" min="1" max="1000" step="1" required></label></fieldset>
+        </div>
+        <p class="fine">استخدم أرقامًا كاملة. أدخل 9000000 لتسعة ملايين ريال. اضبط الفترتين بحسب عدد أيام بقاء الأسهم قائمة.</p>
+        <div class="actions"><button type="submit">احسب ربحية السهم</button><button class="example" type="button" id="example">أدخل بيانات المثال</button></div>
+      </form>
+      <noscript><p>تجد أسفل الصفحة مثالاً يمكن حسابه يدويًا.</p></noscript>
+    </section>
+    <section class="reading" aria-labelledby="results-title">
+      <h2 id="results-title">نتيجة الحساب</h2>
+      <dl aria-live="polite" aria-atomic="true">
+        <div><dt>ربحية السهم الأساسية بالريال</dt><dd><output id="eps" form="basic-eps">—</output></dd></div>
+        <div><dt>متوسط الأسهم المرجح</dt><dd><output id="weighted" form="basic-eps">—</output></dd></div>
+      </dl>
+      <section class="time" aria-labelledby="weights-title">
+        <h3 id="weights-title">حصة كل جزء من أيام الفترة</h3>
+        <div class="bar" aria-hidden="true"><span id="piece-a"></span><span id="piece-b"></span></div>
+        <div class="key"><p>الجزء الأول <output id="weight-a" form="basic-eps">—</output></p><p>الجزء الثاني <output id="weight-b" form="basic-eps">—</output></p></div>
+      </section>
+    </section>
+  </div>
+  <section class="explain"><h2>قبل قراءة الربحية في القوائم</h2><article><h3>اختر الربح المنسوب إلى الأسهم العادية</h3><p>في القوائم الموحدة تبدأ ربحية السهم الأساسية من الربح أو الخسارة المنسوبة إلى حملة الأسهم العادية في الشركة الأم. انتبه إلى وحدة عرض الرقم وإلى تاريخ بداية ونهاية الفترة في إيضاح ربحية السهم.</p></article><article><h3>ميّز المتوسط عن عدد الأسهم في نهاية الفترة</h3><p>لو ظلت 50 مليون سهم قائمة 60 يومًا، ثم أصبحت 60 مليونًا لمدة 30 يومًا، فإن المتوسط يقارب 53.33 مليون سهم. عند ربح افتراضي 9 ملايين ريال، تكون ربحية السهم الأساسية 0.16875 ريال تقريبًا. يعكس الوزن عدد الأيام التي ساد فيها كل عدد من الأسهم.</p></article><article><h3>اقرأ الربحية المخفّضة من إيضاح الشركة</h3><p>تتطلب ربحية السهم المخفّضة وفق IAS 33 بحث أثر الأسهم العادية المحتملة المخفِّضة. قد تؤثر أدوات مثل السندات القابلة للتحويل والخيارات في البسط أو المقام. تحسب هذه الأداة المثال الأساسي حسب المدخلات. عند التجزئة أو إصدار أسهم منحة راجع التعديلات على الفترات المقارنة في إفصاح الشركة.</p></article></section>
+  <section class="sources"><h2>المراجع</h2><ul><li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share.html/">مؤسسة IFRS، معيار ربحية السهم IAS 33</a></li><li><a href="https://www.saudiexchange.sa/Resources/fsPdf/8047_0_2026-03-31_15-01-08_En.pdf">مثال لإيضاحات القوائم المالية على تداول السعودية</a></li></ul></section>
+</main>
+<footer class="wrap top footer"><span>مفكرة ربحية السهم</span><a href="#main">العودة إلى البداية</a></footer>
+</body>
+</html>
